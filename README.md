@@ -8,6 +8,10 @@
 
 ![Dashboard](docs/img/overview.png)
 
+![By launchpad and age](docs/img/by-launchpad.png)
+
+![Graduation curve](docs/img/graduation-curve.png)
+
 ## Why
 
 Launchpads publish launch counts and volume. Nobody publishes how many of those tokens are still around a week later. A trader deciding whether to touch a day-old token, a writer covering launchpad competition, or a launchpad team comparing itself with rivals all need the same number: of the tokens launched here, how many still trade, how many still have real liquidity, and how many ever graduated off the bonding curve.
