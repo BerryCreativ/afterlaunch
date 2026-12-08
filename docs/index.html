@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Afterlaunch: how many new Solana tokens are still alive a week later</title>
+<meta name="description" content="Launch survival on Solana by launchpad: the share of new tokens still trading, still liquid and graduated 1 to 5 days after launch. Data from CoinGecko API and Solana mainnet.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Afterlaunch</h1>
+  <p class="sub">How many new Solana tokens are still alive days after launch, by launchpad.</p>
+  <p class="meta" id="meta">Loading…</p>
+</header>
+<main>
+  <section class="note card">
+    <h2>What the numbers say</h2>
+    <p id="note"></p>
+  </section>
+
+  <section class="card">
+    <div class="row">
+      <h2>Survival curve</h2>
+      <label>Measure
+        <select id="measure">
+          <option value="traded">Still trading (24h volume ≥ $100)</option>
+          <option value="liquid">Still liquid (≥ $10,000 in pools)</option>
+          <option value="mcap100k">Market cap ≥ $100,000</option>
+          <option value="graduated">Graduated off the bonding curve</option>
+        </select>
+      </label>
+    </div>
+    <div id="chart" role="img" aria-label="Survival curve by launchpad"></div>
+    <p class="hint">Each point is a separate cohort of tokens launched that many days ago. Bars show the 95% range; small samples get wide bars.</p>
+  </section>
+
+  <section class="card">
+    <h2>By launchpad and age</h2>
+    <div class="scroll"><table id="grid"></table></div>
+    <p class="hint">Cells show the share and, in brackets, how many tokens were sampled. Grey cells have under 30 tokens; a * marks an older cohort that came back with far fewer pools than the launchpad's day-1 cohort, which points to delisted dead pools (survivors only), so it is left out of the chart and totals.</p>
+  </section>
+
+  <section class="card">
+    <h2>Checked on Solana</h2>
+    <p class="hint">Every sampled token's mint account is read from Solana mainnet: can more supply still be minted, can holders be frozen, and which token program it uses.</p>
+    <div class="scroll"><table id="mints"></table></div>
+  </section>
+
+  <section class="card" id="trackCard" hidden>
+    <h2>Following the same tokens</h2>
+    <p class="hint">Each snapshot keeps the token list. Re-checking those exact tokens later shows real survival over time, not just a comparison of different cohorts.</p>
+    <div class="scroll"><table id="track"></table></div>
+  </section>
+
+  <section class="card">
+    <h2>How it works</h2>
+    <ol class="how">
+      <li><b>Sample launches.</b> For each launchpad and each age (1, 2, 3, 4 and 5 days), the CoinGecko onchain <i>megafilter</i> lists Solana pools on that launchpad created in one-hour slices across the 24-hour window, every two hours. Up to 20 pools per slice.</li>
+      <li><b>Read today's state.</b> CoinGecko's multi-token endpoint gives each token's liquidity across all of its pools, 24-hour volume, market cap and launchpad graduation status. Tokens that moved to a new pool after graduating are still counted, because liquidity is summed across every pool.</li>
+      <li><b>Check the mint on Solana.</b> One <code>getMultipleAccounts</code> call per 100 tokens reads the mint and freeze authority and the token program straight from mainnet.</li>
+      <li><b>Summarise honestly.</b> Shares come with 95% Wilson ranges. Cells with fewer than 30 tokens are greyed out.</li>
+    </ol>
+    <h3>Limits</h3>
+    <ul class="how">
+      <li>CoinGecko stops listing most dead bonding-curve pools after about a week, and smaller launchpads already lose pools by day 7, so older cohorts would mostly show survivors. That is why the study stops at day 5, and why the data-coverage row below is shown.</li>
+      <li>Different ages are different tokens. The "following the same tokens" table fixes that over time.</li>
+      <li>Volume can be wash trading. "Still trading" means activity, not demand.</li>
+    </ul>
+    <div class="scroll"><table id="coverage"></table></div>
+  </section>
+</main>
+<footer>
+  <p class="attr">Market data from <a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener">CoinGecko API</a> <img src="brand/CG-Lockup-2.svg" alt="CoinGecko" height="22"> and <a href="https://www.geckoterminal.com/solana/pools" target="_blank" rel="noopener">GeckoTerminal</a> onchain data. Mint accounts from Solana mainnet.</p>
+  <p>Built by Berry Creative LLC. Open source: <a href="https://github.com/BerryCreativ/afterlaunch">github.com/BerryCreativ/afterlaunch</a>. Not investment advice.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

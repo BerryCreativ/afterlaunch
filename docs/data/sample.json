@@ -1,0 +1,297 @@
+{
+ "generated_at": "2026-12-08T03:49:14Z",
+ "mode": "mock",
+ "preset": "small",
+ "thresholds": {
+  "traded_min_usd": 100.0,
+  "liquid_min_usd": 10000.0,
+  "mcap_min_usd": 100000.0
+ },
+ "launchpads": [
+  {
+   "id": "pump-fun",
+   "label": "Pump.fun"
+  },
+  {
+   "id": "meteora-dbc",
+   "label": "Meteora DBC"
+  }
+ ],
+ "ages": [
+  1,
+  5
+ ],
+ "slices_per_cohort": 2,
+ "cells": {
+  "pump-fun": {
+   "1": {
+    "n": 40,
+    "traded": {
+     "k": 18,
+     "n": 40,
+     "p": 0.45,
+     "lo": 0.30705075280944694,
+     "hi": 0.6017117011155924
+    },
+    "liquid": {
+     "k": 1,
+     "n": 40,
+     "p": 0.025,
+     "lo": 0.0044267174077949195,
+     "hi": 0.1288165948800778
+    },
+    "mcap100k": {
+     "k": 0,
+     "n": 40,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.08762453925039232
+    },
+    "graduated": {
+     "k": 0,
+     "n": 40,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.08762453925039232
+    },
+    "median_reserve_usd": 1351.1475379749368,
+    "median_volume_h24": 30.108491295,
+    "median_grad_minutes": null,
+    "mint_checked": 40,
+    "mint_authority_revoked": 1.0,
+    "freeze_authority_revoked": 1.0,
+    "token_2022": 0.0,
+    "survivor_biased": false
+   },
+   "5": {
+    "n": 40,
+    "traded": {
+     "k": 0,
+     "n": 40,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.08762453925039232
+    },
+    "liquid": {
+     "k": 0,
+     "n": 40,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.08762453925039232
+    },
+    "mcap100k": {
+     "k": 0,
+     "n": 40,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.08762453925039232
+    },
+    "graduated": {
+     "k": 0,
+     "n": 40,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.08762453925039232
+    },
+    "median_reserve_usd": 1575.8542416234018,
+    "median_volume_h24": 0.0,
+    "median_grad_minutes": null,
+    "mint_checked": 40,
+    "mint_authority_revoked": 1.0,
+    "freeze_authority_revoked": 1.0,
+    "token_2022": 0.0,
+    "survivor_biased": false
+   }
+  },
+  "meteora-dbc": {
+   "1": {
+    "n": 40,
+    "traded": {
+     "k": 19,
+     "n": 40,
+     "p": 0.475,
+     "lo": 0.32935229550181694,
+     "hi": 0.6250289314607027
+    },
+    "liquid": {
+     "k": 3,
+     "n": 40,
+     "p": 0.075,
+     "lo": 0.025835556771858226,
+     "hi": 0.19864530159097524
+    },
+    "mcap100k": {
+     "k": 3,
+     "n": 40,
+     "p": 0.075,
+     "lo": 0.025835556771858226,
+     "hi": 0.19864530159097524
+    },
+    "graduated": {
+     "k": 40,
+     "n": 40,
+     "p": 1.0,
+     "lo": 0.9123754607496077,
+     "hi": 1.0
+    },
+    "median_reserve_usd": 0.12398437308738895,
+    "median_volume_h24": 6.9417790843642,
+    "median_grad_minutes": 0.18333333333333332,
+    "mint_checked": 40,
+    "mint_authority_revoked": 1.0,
+    "freeze_authority_revoked": 1.0,
+    "token_2022": 0.0,
+    "survivor_biased": false
+   },
+   "5": {
+    "n": 40,
+    "traded": {
+     "k": 0,
+     "n": 40,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.08762453925039232
+    },
+    "liquid": {
+     "k": 0,
+     "n": 40,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.08762453925039232
+    },
+    "mcap100k": {
+     "k": 1,
+     "n": 40,
+     "p": 0.025,
+     "lo": 0.0044267174077949195,
+     "hi": 0.1288165948800778
+    },
+    "graduated": {
+     "k": 33,
+     "n": 40,
+     "p": 0.825,
+     "lo": 0.6804970794560755,
+     "hi": 0.9125469700311694
+    },
+    "median_reserve_usd": 0.3268182977063397,
+    "median_volume_h24": 0.0,
+    "median_grad_minutes": 1.15,
+    "mint_checked": 40,
+    "mint_authority_revoked": 1.0,
+    "freeze_authority_revoked": 1.0,
+    "token_2022": 0.0,
+    "survivor_biased": false
+   }
+  }
+ },
+ "all": {
+  "1": {
+   "n": 80,
+   "traded": {
+    "k": 37,
+    "n": 80,
+    "p": 0.4625,
+    "lo": 0.3574781238878701,
+    "hi": 0.5709583563319731
+   },
+   "liquid": {
+    "k": 4,
+    "n": 80,
+    "p": 0.05,
+    "lo": 0.01961323712729557,
+    "hi": 0.121624525510822
+   },
+   "mcap100k": {
+    "k": 3,
+    "n": 80,
+    "p": 0.0375,
+    "lo": 0.012834336300788757,
+    "hi": 0.10454891974394322
+   },
+   "graduated": {
+    "k": 40,
+    "n": 80,
+    "p": 0.5,
+    "lo": 0.392972274311075,
+    "hi": 0.607027725688925
+   },
+   "median_reserve_usd": 3.4202334886163226,
+   "median_volume_h24": 13.1142761151842,
+   "median_grad_minutes": 0.18333333333333332,
+   "mint_checked": 80,
+   "mint_authority_revoked": 1.0,
+   "freeze_authority_revoked": 1.0,
+   "token_2022": 0.0
+  },
+  "5": {
+   "n": 80,
+   "traded": {
+    "k": 0,
+    "n": 80,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0458197362645751
+   },
+   "liquid": {
+    "k": 0,
+    "n": 80,
+    "p": 0.0,
+    "lo": 0.0,
+    "hi": 0.0458197362645751
+   },
+   "mcap100k": {
+    "k": 1,
+    "n": 80,
+    "p": 0.0125,
+    "lo": 0.002209918618306224,
+    "hi": 0.06746432423965451
+   },
+   "graduated": {
+    "k": 33,
+    "n": 80,
+    "p": 0.4125,
+    "lo": 0.31105686511513087,
+    "hi": 0.5219615887311697
+   },
+   "median_reserve_usd": 84.45832159737148,
+   "median_volume_h24": 0.0,
+   "median_grad_minutes": 1.15,
+   "mint_checked": 80,
+   "mint_authority_revoked": 1.0,
+   "freeze_authority_revoked": 1.0,
+   "token_2022": 0.0
+  }
+ },
+ "completeness": {
+  "pump-fun": {
+   "1": {
+    "slices": 2,
+    "full_slices": 2,
+    "pools": 40
+   },
+   "5": {
+    "slices": 2,
+    "full_slices": 2,
+    "pools": 40
+   }
+  },
+  "meteora-dbc": {
+   "1": {
+    "slices": 2,
+    "full_slices": 2,
+    "pools": 40
+   },
+   "5": {
+    "slices": 2,
+    "full_slices": 2,
+    "pools": 40
+   }
+  }
+ },
+ "requests": {
+  "coingecko": 16,
+  "solana-rpc": 4
+ },
+ "tokens_sampled": 160,
+ "note": "Across 80 comparable sampled tokens launched 5 days ago, 0.0% still traded at least $100 in the last 24 hours (95% range 0.0% to 4.6%), and 0.0% held $10,000 or more of liquidity. For tokens 1 day old the same share is 46.2%, so most launches stop trading within a day or two. Graduation is a poor signal on Meteora DBC: 82.5% of its day-5 tokens are marked graduated, a median of 1 minute after the pool opened, yet only 0.0% hold $10,000 of liquidity, so many curves there are set to complete almost at once. None of the other launchpads' sampled tokens graduated."
+}
