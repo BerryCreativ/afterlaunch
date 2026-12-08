@@ -69,7 +69,7 @@ The dashboard reads `docs/data/latest.json`, falling back to the offline sample.
 ## Method and limits
 
 - **Why stop at day 5.** CoinGecko stops listing most dead bonding-curve pools after about a week (hour slices of Pump.fun pools older than about 10 days come back nearly empty), and in our Dec 7 test run the day-7 cohorts of five launchpads already came back with far fewer pools than their day-1 cohorts, so older cohorts would mostly contain survivors. A cohort is flagged and left out of comparisons when it returns under half the pools of the launchpad's day-1 cohort. The dashboard's data-coverage table shows how many hour slices hit the 20-pool page limit, so you can see the sample is full inside the window.
-- **Different ages are different tokens.** A cross-section compares today's 1-day-old tokens with today's 7-day-old tokens. Each live run saves its token list, and `afterlaunch track` re-checks the exact same tokens later, which removes that problem as the data builds up.
+- **Different ages are different tokens.** A cross-section compares today's 1-day-old tokens with today's 5-day-old tokens. Each live run saves its token list, and `afterlaunch track` re-checks the exact same tokens later, which removes that problem as the data builds up.
 - **Each slice takes the newest 20 pools in that hour.** Busy launchpads launch far more than 20 tokens an hour, so the sample is spread across the day, not exhaustive.
 - **Volume isn't demand.** Wash trading counts as trading.
 - Thresholds live in `afterlaunch/metrics.py`.
